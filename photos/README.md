@@ -1,0 +1,1 @@
+Put her pictures in this folder. Name them photo-1.jpg, photo-2.jpg, photo-3.jpg, and so on (up to photo-12.jpg). The website will automatically show the files that exist and hide the empty slots. JPG is recommended; edit PHOTO_FILES in ../script.js if you want to use .png or .webp instead.
