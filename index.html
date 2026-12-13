@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#32101d">
+  <meta name="description" content="A little birthday surprise, made with love.">
+  <title>A little something for you ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&family=Homemade+Apple&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <nav class="topbar">
+    <a class="monogram" href="#top" aria-label="Back to top">♡</a>
+    <span>AN OCCASION TO CELEBRATE</span>
+    <a href="#letter" class="nav-link">A little letter ↓</a>
+  </nav>
+  <main id="top">
+    <section class="hero">
+      <div class="side-sprig sprig-left" aria-hidden="true">✳</div>
+      <div class="hero-copy reveal">
+        <p class="eyebrow">A little corner of the internet, made just for you</p>
+        <p class="tiny-rule">✦ &nbsp; WITH LOVE, ALWAYS &nbsp; ✦</p>
+        <h1>Happy<br><em>Birthday</em><span class="heart">♡</span></h1>
+        <p class="hero-sub">For someone who makes ordinary days feel a little more special.</p>
+        <a class="outline-button" href="#letter">Turn the page <span>↘</span></a>
+      </div>
+      <div class="hero-stamp" aria-hidden="true"><span>MADE</span><b>FOR</b><span>YOU</span><i>✿</i></div>
+      <div class="hero-foot"><span>VOL. 01</span><span>EST. TODAY, KEPT FOREVER</span><span>✦</span></div>
+    </section>
+    <section class="letter-section section-pad" id="letter">
+      <div class="section-heading reveal">
+        <span class="section-number">01 / THE LETTER</span>
+        <p class="eyebrow">Some things are better written down</p>
+        <h2>A few words,<br><em>from me to you.</em></h2>
+      </div>
+      <article class="letter-card reveal">
+        <div class="letter-top"><span>MY DEAREST FRIEND,</span><span>✿</span></div>
+        <div class="letter-content" id="letter-content" aria-live="polite">
+          <p class="letter-loading">Your letter will appear here once you add it to <code>letter.txt</code>.</p>
+        </div>
+        <div class="letter-bottom"><span>TAKE YOUR TIME READING THIS</span><span class="signature">with love ♡</span></div>
+      </article>
+      <p class="small-note">A quiet little moment, just for you.</p>
+    </section>
+    <section class="memories-section section-pad" id="memories">
+      <div class="section-heading centered reveal">
+        <span class="section-number">02 / THE KEEPSAKES</span>
+        <p class="eyebrow">Little pieces of time</p>
+        <h2>Moments I'd <em>keep.</em></h2>
+        <p class="section-intro">A tiny gallery of the memories that deserve their own place on the shelf.</p>
+      </div>
+      <div class="gallery" id="gallery" aria-label="Photo memories"></div>
+      <p class="gallery-caption">A collection of moments, and a thousand more to come. &nbsp;✧</p>
+    </section>
+    <section class="cake-section section-pad" id="cake">
+      <div class="section-heading centered reveal">
+        <span class="section-number">03 / MAKE A WISH</span>
+        <p class="eyebrow">A birthday isn't complete without one</p>
+        <h2>One wish.<br><em>All yours.</em></h2>
+        <p class="section-intro">Take a breath, make a wish, and blow out the candles.</p>
+      </div>
+      <div class="cake-stage reveal">
+        <div class="cake-sparkle sparkle-one">✧</div><div class="cake-sparkle sparkle-two">✦</div>
+        <div class="cake" id="cake-art" role="img" aria-label="A little three-layer illustrated birthday cake with lit candles">
+          <div class="candles">
+            <div class="candle"><span class="flame"></span><i></i></div>
+            <div class="candle"><span class="flame"></span><i></i></div>
+            <div class="candle"><span class="flame"></span><i></i></div>
+          </div>
+          <div class="icing icing-top"></div>
+          <div class="cake-layer layer-top"><span class="drip d1"></span><span class="drip d2"></span><span class="drip d3"></span></div>
+          <div class="cake-layer layer-mid"></div>
+          <div class="cake-layer layer-bottom"></div>
+          <div class="cake-plate"></div>
+        </div>
+        <div class="cake-controls">
+          <button class="solid-button" id="mic-button" type="button">Enable microphone <span>↗</span></button>
+          <button class="text-button" id="blow-button" type="button">Or tap here to blow them out</button>
+          <p id="cake-status" class="cake-status" aria-live="polite">The candles are waiting for you.</p>
+        </div>
+        <div class="wish-message" id="wish-message" hidden>
+          <span class="wish-star">✧</span>
+          <h3>Make a wish.</h3>
+          <p>May this next chapter be as lovely as you are.</p>
+          <button class="text-button" id="relight-button" type="button">Light them again ↺</button>
+        </div>
+      </div>
+    </section>
+    <section class="closing-section">
+      <div class="closing-ornament">❧</div>
+      <p class="eyebrow">And before you go...</p>
+      <h2>Here's to you,<br><em>and all that's ahead.</em></h2>
+      <p>May life be gentle with you. May it surprise you beautifully.</p>
+      <div class="closing-heart">♡</div>
+      <span class="closing-small">HAPPY BIRTHDAY — WITH ALL MY LOVE</span>
+    </section>
+  </main>
+  <footer><span>MADE WITH LOVE</span><span>✦</span><span>FOR YOUR DAY, AND EVERY DAY AFTER.</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
