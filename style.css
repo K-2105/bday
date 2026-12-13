@@ -9,3 +9,62 @@
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:translateY(0)}
 @keyframes flicker{from{transform:rotate(-4deg) scale(.96)}to{transform:rotate(5deg) scale(1.04)}}@keyframes rise{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:700px){.topbar{height:58px;padding:0 20px;font-size:7px}.hero{min-height:calc(90svh - 58px);padding:80px 20px}.hero-stamp{right:7%;top:9%;width:68px;height:68px;font-size:7px}.hero-stamp b{font-size:14px}.hero-sub{font-size:18px;margin-top:35px}.hero-foot{font-size:6px}.section-pad{padding:85px 7vw}.section-heading{margin-bottom:38px}.letter-content{font-size:18px}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-top:40px}.photo-card{padding:7px 7px 25px}.photo-card figcaption{font-size:14px}.cake-stage{min-height:380px}.cake{transform:scale(.9);transform-origin:top center;margin-bottom:-20px}.cake-sparkle{display:none}.closing-section{padding:90px 20px}.closing-section>p:not(.eyebrow){max-width:300px}footer{font-size:6px;padding:18px 15px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+/* Side keepsakes: the supplied photographs become quiet vintage ornaments. */
+.side-memories{position:fixed;z-index:0;top:50%;width:clamp(76px,9vw,132px);display:flex;flex-direction:column;gap:22px;pointer-events:none;transform:translateY(-50%);opacity:.9}
+.side-memories-left{left:1.2vw}.side-memories-right{right:1.2vw}
+.side-memories img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;padding:6px 6px 19px;background:#eadcc8;box-shadow:0 8px 26px #10040a66;border:1px solid #d5c2a7}
+.side-memories img:nth-child(odd){transform:rotate(-5deg)}.side-memories img:nth-child(even){transform:rotate(4deg)}
+main,footer,.topbar{position:relative;z-index:1}
+@media(min-width:1100px){main{margin-left:clamp(90px,10vw,145px);margin-right:clamp(90px,10vw,145px)}}
+@media(max-width:1099px){.side-memories{display:none}}
+/* Phone-first refinements */
+@media(max-width:700px){
+  html{scroll-padding-top:62px}
+  body{font-size:14px}
+  .topbar{height:58px;padding:0 16px;gap:10px}
+  .topbar>span{font-size:6.5px;letter-spacing:.13em;text-align:center}
+  .monogram{font-size:27px;flex:0 0 auto}.nav-link{font-size:8px;white-space:nowrap}
+  .hero{min-height:calc(88svh - 58px);padding:82px 22px 76px}
+  .hero-copy{width:100%}.hero h1{font-size:clamp(68px,17vw,104px);line-height:.78}
+  .hero-sub{max-width:300px;font-size:18px;line-height:1.35;margin:30px auto 26px}
+  .hero-stamp{right:7%;top:5%;width:58px;height:58px;font-size:6px}
+  .hero-stamp b{font-size:12px}.hero-stamp i{font-size:13px;bottom:-10px}
+  .sprig-left{left:-25px;top:24%;font-size:95px}
+  .hero-foot{left:18px;right:18px;bottom:18px;font-size:6px;letter-spacing:.12em}
+  .section-pad{padding:72px 20px}
+  .section-heading{margin-bottom:34px}
+  .section-number{margin-bottom:22px;font-size:8px}
+  .section-heading h2{font-size:clamp(44px,12vw,64px);line-height:.9}
+  .section-heading .eyebrow{font-size:8px;letter-spacing:.17em}
+  .section-intro{font-size:16px;margin-top:18px}
+  .letter-card{padding:27px 23px}
+  .letter-card:before{inset:7px}
+  .letter-top,.letter-bottom{font-size:7px;letter-spacing:.12em}
+  .letter-content{font-size:18px;line-height:1.65;padding:23px 0;min-height:140px}
+  .signature{font-size:14px}
+  .small-note,.gallery-caption{font-size:15px;line-height:1.5}
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:34px}
+  .photo-card{padding:6px 6px 22px}
+  .photo-card img{aspect-ratio:3/4}
+  .photo-card figcaption{font-size:13px;padding-top:9px}
+  .photo-card .photo-index{top:12px;left:12px;font-size:7px}
+  .cake-stage{min-height:350px;padding-top:12px}
+  .cake{width:min(350px,94vw);transform:scale(.86);transform-origin:top center;margin-bottom:-30px}
+  .cake-controls{margin-top:22px;padding:0 12px}
+  .solid-button{min-height:46px;justify-content:center;width:min(100%,280px);padding:13px 16px}
+  .text-button{font-size:9px;line-height:1.6}
+  .cake-status{font-size:15px;line-height:1.4;max-width:280px}
+  .wish-message h3{font-size:36px}
+  .closing-section{padding:78px 22px 72px}
+  .closing-section h2{font-size:clamp(43px,11vw,62px)}
+  .closing-section>p:not(.eyebrow){font-size:17px;line-height:1.5;max-width:290px}
+  .closing-small{font-size:7px;letter-spacing:.16em}
+  footer{padding:17px 14px;gap:8px;font-size:5.5px;letter-spacing:.12em}
+}
+@media(max-width:380px){
+  .topbar>span{font-size:5.5px}.nav-link{font-size:7px}
+  .hero h1{font-size:66px}.gallery{gap:9px}
+  .cake{transform:scale(.78);margin-bottom:-48px}
+  footer{font-size:5px}
+}
