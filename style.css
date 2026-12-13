@@ -68,3 +68,56 @@ main,footer,.topbar{position:relative;z-index:1}
   .cake{transform:scale(.78);margin-bottom:-48px}
   footer{font-size:5px}
 }
+
+
+/* Floral corner framing — uses the supplied vintage flower corner asset. */
+.floral-page{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+}
+.floral-page::before,
+.floral-page::after{
+  content:"";
+  position:absolute;
+  width:clamp(150px,20vw,270px);
+  aspect-ratio:1;
+  height:auto;
+  background-image:url("assets/memory-3.jpg");
+  background-repeat:no-repeat;
+  background-size:100% auto;
+  background-position:right bottom;
+  filter:url(#floral-key);
+  opacity:.88;
+  pointer-events:none;
+  z-index:-1;
+  border:0;
+  border-radius:0;
+}
+.floral-page::before{
+  top:-10px;
+  right:-10px;
+  transform:scaleY(-1);
+}
+.floral-page::after{
+  bottom:-10px;
+  left:-10px;
+  transform:scaleX(-1);
+}
+/* The old side rails made the desktop content unnecessarily narrow. */
+@media(min-width:1100px){
+  main{margin:0}
+  .floral-page::before,.floral-page::after{width:clamp(210px,18vw,280px)}
+}
+/* Keep the flowers tucked into the corners on phones. */
+@media(max-width:700px){
+  .floral-page::before,.floral-page::after{
+    width:clamp(112px,30vw,158px);
+    opacity:.58;
+  }
+  .floral-page::before{top:-7px;right:-7px}
+  .floral-page::after{bottom:-7px;left:-7px}
+}
+@media(max-width:380px){
+  .floral-page::before,.floral-page::after{width:108px;opacity:.48}
+}
