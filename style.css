@@ -81,7 +81,7 @@ main,footer,.topbar{position:relative;z-index:1}
 }
 .floral-page::before{top:-12px;right:-10px}
 .floral-page::after{bottom:-12px;left:-10px;transform:rotate(180deg);opacity:.72}
-.floral-page>*{position:relative;z-index:1}
+.floral-page>*{z-index:1}.floral-page>:not(.hero-stamp):not(.hero-foot):not(.side-sprig){position:relative}
 .hero.floral-page::before,.closing-section.floral-page::before{width:clamp(230px,30vw,390px);opacity:.88}
 .hero.floral-page::after,.closing-section.floral-page::after{width:clamp(210px,27vw,350px)}
 .letter-section.floral-page::before,.letter-section.floral-page::after{opacity:.55;width:clamp(150px,19vw,245px)}
