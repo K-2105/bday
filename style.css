@@ -64,58 +64,57 @@
 
 
 
-/* ── The botanical frame system ──────────────────────────────────
-   Five original SVG compositions; each section gets its own plant
-   silhouette, scale, placement and atmosphere. */
+
+/* Victorian scrollwork frame — original SVG corner ornaments. */
 .floral-page{position:relative;isolation:isolate;overflow:hidden}
 .floral-page::before,.floral-page::after{
  content:"";position:absolute;z-index:0;pointer-events:none;
- width:clamp(260px,34vw,470px);height:clamp(245px,31vw,420px);
  background-repeat:no-repeat;background-size:contain;
- opacity:.92;filter:drop-shadow(0 7px 18px #1a071022);
+ width:clamp(190px,25vw,340px);height:clamp(150px,20vw,270px);
+ opacity:.78;filter:drop-shadow(0 3px 10px #1a07101c);
+ animation:ornament-breathe 18s ease-in-out infinite;
 }
-.floral-page::before{top:-20px;right:-22px;background-position:top right}
-.floral-page::after{bottom:-24px;left:-24px;transform:rotate(180deg);background-position:top right;opacity:.82}
-.floral-page>*:not(.hero-stamp):not(.hero-foot):not(.side-sprig){position:relative;z-index:1}.floral-page .hero-stamp,.floral-page .hero-foot,.floral-page .side-sprig{z-index:2}
-.hero.floral-page::before{background-image:url("botanicals/hero-botanical.svg");width:clamp(330px,42vw,560px);height:clamp(290px,37vw,500px);opacity:1;top:-8px;right:-18px}
-.hero.floral-page::after{background-image:url("botanicals/hero-botanical.svg");width:clamp(300px,38vw,510px);height:clamp(270px,34vw,455px);left:-22px;bottom:-18px;opacity:.92}
-.letter-section.floral-page::before,.letter-section.floral-page::after{background-image:url("botanicals/letter-botanical.svg");width:clamp(245px,29vw,390px);height:clamp(230px,27vw,365px);opacity:.78}
-.letter-section.floral-page::before{right:-28px;top:-12px}
-.letter-section.floral-page::after{left:-28px;bottom:-16px;opacity:.7}
-.memories-section.floral-page::before,.memories-section.floral-page::after{background-image:url("botanicals/memories-botanical.svg");width:clamp(290px,35vw,470px);height:clamp(270px,33vw,440px);opacity:.9}
-.memories-section.floral-page::before{right:-24px;top:-18px}
-.memories-section.floral-page::after{left:-24px;bottom:-18px;opacity:.82}
-.cake-section.floral-page::before,.cake-section.floral-page::after{background-image:url("botanicals/cake-botanical.svg");width:clamp(245px,29vw,390px);height:clamp(230px,27vw,365px);opacity:.78}
-.cake-section.floral-page::before{right:-25px;top:-20px}
-.cake-section.floral-page::after{left:-25px;bottom:-20px;opacity:.68}
-.closing-section.floral-page::before,.closing-section.floral-page::after{background-image:url("botanicals/closing-botanical.svg");width:clamp(340px,42vw,560px);height:clamp(310px,38vw,510px);opacity:1}
-.closing-section.floral-page::before{right:-24px;top:-20px}
-.closing-section.floral-page::after{left:-24px;bottom:-22px;opacity:.9}
-.hero.floral-page,.closing-section.floral-page{background-image:radial-gradient(ellipse at 50% 48%,#59243a 0%,#3a1020 58%,#260914 100%)}
-.letter-section.floral-page{background-image:radial-gradient(ellipse at 50% 50%,#f5eddf 0%,#eee1ce 72%,#e5d3bd 100%)}
-.memories-section.floral-page{background-image:radial-gradient(ellipse at 50% 50%,#43182b 0%,#2d0c19 72%,#230814 100%)}
-.cake-section.floral-page{background-image:radial-gradient(ellipse at 50% 50%,#f5ecdf 0%,#f0e4d3 75%,#e6d5c0 100%)}
-.floral-page .section-heading,.floral-page .hero-copy,.floral-page .letter-card,.floral-page .gallery,.floral-page .cake-stage{z-index:2}
-.floral-page .letter-card{background:#f1e5d4ed}
-.floral-page .photo-card{position:relative;z-index:2}
-.floral-page .cake-stage{position:relative}
+.floral-page::before{top:-12px;right:-12px;background-position:top right}
+.floral-page::after{bottom:-12px;left:-12px;transform:rotate(180deg);background-position:top right;animation-delay:-9s;opacity:.68}
+.floral-page>*:not(.hero-stamp):not(.hero-foot):not(.side-sprig){position:relative;z-index:1}
+.floral-page .hero-stamp,.floral-page .hero-foot,.floral-page .side-sprig{z-index:2}
+.hero.floral-page::before,.hero.floral-page::after{background-image:url("botanicals/hero-botanical.svg");width:clamp(270px,33vw,440px);height:clamp(205px,25vw,340px);opacity:.88}
+.hero.floral-page::before{top:-12px;right:-12px}
+.hero.floral-page::after{bottom:-16px;left:-14px;opacity:.78}
+.letter-section.floral-page::before,.letter-section.floral-page::after{background-image:url("botanicals/letter-botanical.svg");width:clamp(180px,22vw,290px);height:clamp(140px,17vw,225px);opacity:.54}
+.letter-section.floral-page::before{top:-10px;right:-10px}
+.letter-section.floral-page::after{bottom:-12px;left:-12px;opacity:.48}
+.memories-section.floral-page::before,.memories-section.floral-page::after{background-image:url("botanicals/memories-botanical.svg");width:clamp(220px,28vw,365px);height:clamp(165px,21vw,275px);opacity:.78}
+.memories-section.floral-page::before{top:-12px;right:-12px}
+.memories-section.floral-page::after{bottom:-15px;left:-12px;opacity:.7}
+.cake-section.floral-page::before,.cake-section.floral-page::after{background-image:url("botanicals/cake-botanical.svg");width:clamp(170px,21vw,275px);height:clamp(130px,16vw,215px);opacity:.48}
+.cake-section.floral-page::before{top:-10px;right:-10px}
+.cake-section.floral-page::after{bottom:-12px;left:-12px;opacity:.42}
+.closing-section.floral-page::before,.closing-section.floral-page::after{background-image:url("botanicals/closing-botanical.svg");width:clamp(285px,35vw,460px);height:clamp(215px,27vw,355px);opacity:.9}
+.closing-section.floral-page::before{top:-12px;right:-12px}
+.closing-section.floral-page::after{bottom:-14px;left:-14px;opacity:.82}
+@keyframes ornament-breathe{
+ 0%,100%{translate:0 0;filter:drop-shadow(0 3px 9px #1a071018)}
+ 50%{translate:0 4px;filter:drop-shadow(0 5px 13px #1a071030)}
+}
 @media(max-width:900px){
- .hero.floral-page::before,.hero.floral-page::after{width:clamp(240px,43vw,370px);height:clamp(230px,40vw,350px)}
- .closing-section.floral-page::before,.closing-section.floral-page::after{width:clamp(260px,44vw,380px);height:clamp(245px,41vw,360px)}
+ .hero.floral-page::before,.hero.floral-page::after{width:clamp(210px,36vw,300px);height:clamp(160px,27vw,235px)}
+ .closing-section.floral-page::before,.closing-section.floral-page::after{width:clamp(220px,38vw,320px);height:clamp(170px,29vw,250px)}
 }
 @media(max-width:700px){
- .floral-page::before,.floral-page::after{width:clamp(170px,48vw,245px);height:clamp(165px,45vw,235px);opacity:.52}
- .hero.floral-page::before,.hero.floral-page::after{width:clamp(185px,52vw,270px);height:clamp(175px,49vw,255px);opacity:.72}
- .letter-section.floral-page::before,.letter-section.floral-page::after{width:clamp(155px,42vw,215px);height:clamp(150px,40vw,205px);opacity:.48}
- .memories-section.floral-page::before,.memories-section.floral-page::after{width:clamp(180px,48vw,245px);height:clamp(170px,45vw,230px);opacity:.62}
- .cake-section.floral-page::before,.cake-section.floral-page::after{width:clamp(150px,41vw,210px);height:clamp(145px,39vw,200px);opacity:.45}
- .closing-section.floral-page::before,.closing-section.floral-page::after{width:clamp(195px,54vw,275px);height:clamp(185px,51vw,265px);opacity:.7}
- .floral-page::before{top:-10px;right:-18px}
- .floral-page::after{bottom:-12px;left:-18px}
- .hero.floral-page::before{top:-8px;right:-14px}
- .hero.floral-page::after{bottom:-10px;left:-14px}
+ .floral-page::before,.floral-page::after{width:clamp(135px,38vw,190px);height:clamp(105px,30vw,150px);opacity:.42}
+ .hero.floral-page::before,.hero.floral-page::after{width:clamp(175px,47vw,245px);height:clamp(135px,36vw,190px);opacity:.68}
+ .letter-section.floral-page::before,.letter-section.floral-page::after{width:clamp(125px,34vw,175px);height:clamp(100px,27vw,140px);opacity:.36}
+ .memories-section.floral-page::before,.memories-section.floral-page::after{width:clamp(155px,42vw,215px);height:clamp(120px,33vw,180px);opacity:.55}
+ .cake-section.floral-page::before,.cake-section.floral-page::after{width:clamp(120px,32vw,165px);height:clamp(95px,25vw,135px);opacity:.34}
+ .closing-section.floral-page::before,.closing-section.floral-page::after{width:clamp(185px,50vw,255px);height:clamp(145px,39vw,210px);opacity:.68}
+ .floral-page::before{top:-7px;right:-9px}
+ .floral-page::after{bottom:-8px;left:-9px}
 }
 @media(max-width:380px){
- .hero.floral-page::before,.hero.floral-page::after{width:180px;height:175px}
- .letter-section.floral-page::before,.letter-section.floral-page::after,.cake-section.floral-page::before,.cake-section.floral-page::after{width:145px;height:140px}
+ .hero.floral-page::before,.hero.floral-page::after{width:168px;height:130px}
+ .letter-section.floral-page::before,.letter-section.floral-page::after,.cake-section.floral-page::before,.cake-section.floral-page::after{width:115px;height:90px}
+}
+@media(prefers-reduced-motion:reduce){
+ .floral-page::before,.floral-page::after{animation:none!important}
 }
