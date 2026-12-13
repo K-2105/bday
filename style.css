@@ -76,7 +76,7 @@
 }
 .floral-page::before{top:-20px;right:-22px;background-position:top right}
 .floral-page::after{bottom:-24px;left:-24px;transform:rotate(180deg);background-position:top right;opacity:.82}
-.floral-page>*{position:relative;z-index:1}
+.floral-page>*:not(.hero-stamp):not(.hero-foot):not(.side-sprig){position:relative;z-index:1}.floral-page .hero-stamp,.floral-page .hero-foot,.floral-page .side-sprig{z-index:2}
 .hero.floral-page::before{background-image:url("botanicals/hero-botanical.svg");width:clamp(330px,42vw,560px);height:clamp(290px,37vw,500px);opacity:1;top:-8px;right:-18px}
 .hero.floral-page::after{background-image:url("botanicals/hero-botanical.svg");width:clamp(300px,38vw,510px);height:clamp(270px,34vw,455px);left:-22px;bottom:-18px;opacity:.92}
 .letter-section.floral-page::before,.letter-section.floral-page::after{background-image:url("botanicals/letter-botanical.svg");width:clamp(245px,29vw,390px);height:clamp(230px,27vw,365px);opacity:.78}
