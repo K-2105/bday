@@ -1,0 +1,7 @@
+PASTE YOUR LETTER BELOW THIS LINE.
+
+Replace this text with your own letter. Keep the file named letter.txt.
+Separate paragraphs with a blank line.
+
+With love,
+[Your name]
