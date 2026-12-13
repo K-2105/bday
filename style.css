@@ -76,7 +76,8 @@ main,footer,.topbar{position:relative;z-index:1}
 .floral-page::before,.floral-page::after{
  content:"";position:absolute;z-index:0;pointer-events:none;
  width:clamp(175px,24vw,310px);aspect-ratio:1;
- background:url("assets/floral-corners.svg") center/contain no-repeat;
+ background:url("assets/floral-top-right.svg") center/contain no-repeat;
+ filter:saturate(1.12) contrast(1.04);
  opacity:.82;
 }
 .floral-page::before{top:-12px;right:-10px}
